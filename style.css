@@ -71,6 +71,23 @@ nav a:hover{color:var(--pink)}nav a:hover::after{width:100%}
 .btn-ghost:hover{border-color:var(--pink2)}
 .btn2{display:inline-block;color:var(--pink);padding:12px 4px 0;text-decoration:none;font-weight:700;font-size:14.5px;text-align:center}
 .btn2:hover{text-decoration:underline;text-underline-offset:4px}
+/* PIN-STYLE CARDS */
+.pin-grid{max-width:1120px;margin:22px auto 60px;padding:0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,380px));justify-content:center;gap:24px;align-items:start}
+.pin{border-radius:28px;padding:24px 20px 20px;box-shadow:0 18px 45px rgba(190,70,125,.18);text-align:center;overflow:hidden;transition:transform .3s cubic-bezier(.2,.8,.25,1),box-shadow .3s ease}
+.pin:hover{transform:translateY(-6px);box-shadow:0 28px 55px rgba(190,80,130,.26)}
+.pin-brand{display:inline-block;background:rgba(255,255,255,.88);padding:5px 14px;border-radius:999px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:var(--ink)}
+.pin h2{font-family:Fraunces,Georgia,serif;font-size:31px;line-height:1.12;margin:14px 0 6px;font-weight:800}
+.pin h2 a{color:var(--ink);text-decoration:none}
+.pin-sub{margin:0;color:#5c4353;font-size:16px}
+.pin-art{margin:16px -20px 8px}.pin-art svg{width:100%;height:auto;display:block}
+.pin-chips span{display:inline-block;background:#fff;border-radius:999px;padding:6px 13px;margin:3px;font-weight:700;font-size:13px;box-shadow:0 4px 12px rgba(120,30,70,.08)}
+.pin-shop{display:block;margin:16px auto 8px;background:linear-gradient(92deg,var(--pink),#ff6b4a);color:#fff;font-weight:900;font-size:18px;border-radius:999px;padding:13px 20px;max-width:270px;box-shadow:0 10px 24px rgba(214,51,108,.35);text-decoration:none;transition:transform .22s ease,box-shadow .22s ease}
+.pin-shop:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(214,51,108,.45)}
+.pin-foot{color:#8a6a7a;font-size:12px}
+.pin-notes{display:inline-block;margin-top:7px;color:var(--pink);font-weight:700;font-size:14px;text-decoration:none}
+.pin-notes:hover{text-decoration:underline;text-underline-offset:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:640px){.pin-grid{grid-template-columns:minmax(0,430px);gap:20px;padding:0 14px}.pin h2{font-size:29px}}
 /* REVEAL */
 .js .reveal{opacity:0;transform:translateY(30px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.8,.25,1)}
 .js .reveal.in{opacity:1;transform:none}
