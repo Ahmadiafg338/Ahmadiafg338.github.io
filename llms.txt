@@ -1,0 +1,2 @@
+# Glow Beauty Finds
+Simple skincare affiliate site: Korean sheet masks, sunscreen, cleanser, toner pads, lip care. Product pages under /products/.
